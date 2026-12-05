@@ -1,0 +1,7 @@
+URL = "https://www.saucedemo.com"
+STANDARD_USER = "standard_user"
+LOCKED_USER = "locked_out_user"
+WRONG_PASSWORD_USER = "wrong_user"
+PASSWORD = "secret_sauce"
+WRONG_PASSWORD = "wrong_password"
+BROWSER = "Chrome"
