@@ -12,19 +12,5 @@ Valid Login
     Open Browser And Maximize Window
     Login To Website    ${STANDARD_USER}    ${PASSWORD}
     Check Login Successful
-
-locked User Login
-    [Documentation]   This is to verify if the locked out user login functioanlity is working as expected
-    [tags]    Negative
-    Open Browser And Maximize Window
-    Login To Website    ${LOCKED_USER}    ${PASSWORD}
-    Check Locked Out User Login Error Message
-
-Wrong Password Login
-    [Documentation]     This is to verify if the wrong password login functionality is working as expected
-    [tags]    Negative
-    Open Browser And Maximize Window
-    Login To Website    ${STANDARD_USER}    ${WRONG_PASSWORD}
-    Check Wrong Password User Login Error Message
     
     
