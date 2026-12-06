@@ -26,3 +26,8 @@ Add First Item To Cart
 Check Login Successful
     Wait Until Element is Visible    xpath=//span[text()='Products']
 
+
+Page Title Should Be
+    [Arguments]    ${expected_title}
+    Wait Until Element Is Visible    css=[data-test="title"]    5s
+    Element Text Should Be           css=[data-test="title"]    ${expected_title}
