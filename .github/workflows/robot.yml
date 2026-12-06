@@ -1,0 +1,31 @@
+name: Robot Framework Tests
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - name: CHeckout Code
+        uses: actions/checkout@v4
+      
+      - name: Install Python
+        uses:  actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run Smoke Tests
+        run: robot -d results --variable BROWSER:headlessChrome --include smoke tests
+
+      - name: Upload reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: Robot-results
+          path: results
