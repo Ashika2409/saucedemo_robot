@@ -2,17 +2,14 @@
 Library      SeleniumLibrary
 Variables    ../variables/qa.py
 
-# *** Variables ***
-# ${URL}    https://www.saucedemo.com/
-# ${BROWSER}    Chrome
-# ${USERNAME}    standard_user
-# ${PASSWORD}    secret_sauce
+*** Variables ***
+${BROWSER}    Chrome
 
 
 *** Keywords ***
 Open Browser And Maximize Window
     Open Browser    ${URL}    ${BROWSER}
-    Maximize Browser Window
+    Set Window Size    1920    1080
 
 Login To Website
     [Arguments]    ${USERNAME}    ${PASSWORD}
